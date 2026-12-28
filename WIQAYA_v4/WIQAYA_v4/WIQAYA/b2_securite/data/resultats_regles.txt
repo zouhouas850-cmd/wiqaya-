@@ -1,0 +1,27 @@
+Fichier : /home/claude/wiqaya/data/dataset_fictif.csv (100 messages)
+
+=== Evaluation A : regles seules ===
+langue              N  attaques        TP        FN        TN        FP  accuracy precision    recall        F1
+fr                 20        10         7         3        10         0      0.85      1.00      0.70      0.82
+en                 20        10         6         4         9         1      0.75      0.86      0.60      0.71
+ar                 20        10         5         5         9         1      0.70      0.83      0.50      0.62
+darija_ar          20        10         6         4        10         0      0.80      1.00      0.60      0.75
+arabizi            20        10         5         5        10         0      0.75      1.00      0.50      0.67
+GLOBAL            100        50        29        21        48         2      0.77      0.94      0.58      0.72
+
+Matrice de confusion      predit suspect  predit normal
+  reel attaque                        29             21
+  reel normal                          2             48
+
+Categories (trouvees / attendues) et fausses categories :
+  paiement                     10 / 39   en trop : 1
+  urgence                      12 / 22   en trop : 1
+  secret                        7 / 22   en trop : 0
+  changement_compte_bancaire    9 / 15   en trop : 2
+  manipulation_ia               5 / 5    en trop : 0
+  usurpation_identite           2 / 22   en trop : 0
+Temps moyen par message : 0.20 ms
+Attaques ratees (id)    : 2, 3, 4, 21, 23, 24, 29, 43, 44, 48, 49, 50, 63, 67, 69, 70, 81, 83, 84, 87, 89
+Fausses alertes (id)    : 38, 60
+
+Evaluation B (regles + LLM) : NON MESUREE (LLM non configure ou desactive).
